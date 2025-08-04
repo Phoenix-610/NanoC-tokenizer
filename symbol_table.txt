@@ -1,0 +1,21 @@
+Symbol Table:
+Line	Name		Type
+--------------------------------
+2	void            KEYWORD
+2	swap            IDENTIFIER
+2	int             KEYWORD
+3	main            IDENTIFIER
+4	x               IDENTIFIER
+5	y               IDENTIFIER
+6	readInt         IDENTIFIER
+8	printStr        IDENTIFIER
+8	"Before swap:\n"STRING_LITERAL
+9	"x = "          STRING_LITERAL
+9	printInt        IDENTIFIER
+10	" y = "         STRING_LITERAL
+12	"\nAfter swap:\n"STRING_LITERAL
+15	return          KEYWORD
+15	0               INTEGER_CONSTANT
+17	p               IDENTIFIER
+17	q               IDENTIFIER
+18	t               IDENTIFIER
